@@ -1,0 +1,7 @@
+inventory
+inventory.exe
+products.txt
+*.o
+*.dSYM/
+.DS_Store
+.vscode/
